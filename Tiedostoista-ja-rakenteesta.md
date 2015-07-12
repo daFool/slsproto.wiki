@@ -12,6 +12,6 @@
 * **footer.html** - Sivujen footer-tiedosto
 * **datatables_language.js** - Datatablen lokalisaatiotiedosto
 * **classes/** - hakemistossa on luokkia, jotka toteuttavat sovelluksen tietomallia
-  * **protot**.php - kaikki mikä liittyy proto-tauluun ja protojen käsittelemiseen
+  * **protot.php** - kaikki mikä liittyy proto-tauluun ja protojen käsittelemiseen
 
   
