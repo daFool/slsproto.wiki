@@ -4,11 +4,11 @@
   * **database.php** - "rajapinta" tietokantaan, sisältää logitus-funktion log, joka kirjoittaa tietokannan logitaullun 
   * **google_auth.php** - Autentikointi Googlea-vastaan
 * **session.php** - Istunnon käsittely. Kutsuu tarvittaessa google-kirjautumista: helpers/google_auth.php
-* html_base.html - Sisältää html-rakenteen alun, latailee jqueryt, bootstrapit, datatablesin, autocompleten, tyylit jne..
-* index.php - Sovelluksen pääsivu
-  * json_protot.php  - Datatablesin kutsuma ajax-palvelu, joka lataa protoluettelon kannasta
-  * json_sessiot.php - Datatablesin kutsuma ajax-palvelu, joka lataa protosessioluettelon kannasta
-* navbar.html - Sisältää valikkoon liittyvän tekstin
-* footer.html - Sivujen footer-tiedosto
+* **html_base.html** - Sisältää html-rakenteen alun, latailee jqueryt, bootstrapit, datatablesin, autocompleten, tyylit jne..
+* **index.php** - Sovelluksen pääsivu
+  * **json_protot.php**  - Datatablesin kutsuma ajax-palvelu, joka lataa protoluettelon kannasta
+  * **json_sessiot.php** - Datatablesin kutsuma ajax-palvelu, joka lataa protosessioluettelon kannasta
+* **navbar.html** - Sisältää valikkoon liittyvän tekstin
+* **footer.html** - Sivujen footer-tiedosto
 
   
