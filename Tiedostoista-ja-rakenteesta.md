@@ -10,5 +10,5 @@
   * **json_sessiot.php** - Datatablesin kutsuma ajax-palvelu, joka lataa protosessioluettelon kannasta
 * **navbar.html** - Sisältää valikkoon liittyvän tekstin
 * **footer.html** - Sivujen footer-tiedosto
-
+* datatables_language.js - Datatablen lokalisaatiotiedosto
   
