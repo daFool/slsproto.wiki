@@ -17,3 +17,9 @@
 
 ### Yleisesti
 * Logaus!
+* Bootstrap-luokat
+* Testaaminen muillakin selaimilla kuin Fedoran Chromella
+
+
+### Sessiot
+* Oikeudet
